@@ -1,0 +1,95 @@
+[
+  {
+    "name": "m1_looped_sb160_w64_cached",
+    "ready": true,
+    "load_s": 2.04,
+    "swap_start_mb": 673.75,
+    "prompts": [
+      {
+        "id": "arith_smoke",
+        "wall_s": 14.63,
+        "prompt_tok_s": 9.6,
+        "decode_tok_s": 5.18,
+        "predicted_n": 62,
+        "rss_mb": 4342.1,
+        "swap_mb": 665.75,
+        "has_391": true
+      },
+      {
+        "id": "sustained_160",
+        "wall_s": 33.9,
+        "prompt_tok_s": 10.67,
+        "decode_tok_s": 5.07,
+        "predicted_n": 160,
+        "rss_mb": 4333.1,
+        "swap_mb": 650.94,
+        "has_391": null
+      }
+    ],
+    "peak_rss_mb": 4342.1,
+    "swap_end_mb": 650.94,
+    "swap_delta_mb": -22.8
+  },
+  {
+    "name": "m1_looped_sb192_w72_direct",
+    "ready": true,
+    "load_s": 2.02,
+    "swap_start_mb": 650.94,
+    "prompts": [
+      {
+        "id": "arith_smoke",
+        "wall_s": 14.13,
+        "prompt_tok_s": 9.17,
+        "decode_tok_s": 5.47,
+        "predicted_n": 62,
+        "rss_mb": 4731.6,
+        "swap_mb": 831.62,
+        "has_391": true
+      },
+      {
+        "id": "sustained_160",
+        "wall_s": 31.51,
+        "prompt_tok_s": 10.02,
+        "decode_tok_s": 5.52,
+        "predicted_n": 160,
+        "rss_mb": 4723.4,
+        "swap_mb": 806.69,
+        "has_391": null
+      }
+    ],
+    "peak_rss_mb": 4731.6,
+    "swap_end_mb": 806.69,
+    "swap_delta_mb": 155.8
+  },
+  {
+    "name": "m1_looped_sb192_w72_cached",
+    "ready": true,
+    "load_s": 2.02,
+    "swap_start_mb": 806.69,
+    "prompts": [
+      {
+        "id": "arith_smoke",
+        "wall_s": 13.57,
+        "prompt_tok_s": 9.12,
+        "decode_tok_s": 5.77,
+        "predicted_n": 62,
+        "rss_mb": 4725.8,
+        "swap_mb": 790.69,
+        "has_391": true
+      },
+      {
+        "id": "sustained_160",
+        "wall_s": 32.39,
+        "prompt_tok_s": 10.11,
+        "decode_tok_s": 5.34,
+        "predicted_n": 160,
+        "rss_mb": 4721.8,
+        "swap_mb": 743.5,
+        "has_391": null
+      }
+    ],
+    "peak_rss_mb": 4725.8,
+    "swap_end_mb": 743.5,
+    "swap_delta_mb": -63.2
+  }
+]
